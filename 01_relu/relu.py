@@ -11,7 +11,7 @@ import torch
 
 
 def relu(x: torch.Tensor) -> torch.Tensor:
-    pass  # Replace this
+    return torch.where(x > 0, x, 0)
 
 
 if __name__ == "__main__":
