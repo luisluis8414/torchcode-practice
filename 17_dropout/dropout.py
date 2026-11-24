@@ -1,0 +1,30 @@
+"""Task 17: Implement Dropout from scratch.
+
+Rules:
+- Training mode: zero each element with probability p, scale the rest by 1 / (1 - p).
+- Eval mode: return the input unchanged.
+- Do NOT use nn.Dropout or F.dropout.
+
+Run the tests with:  uv run pytest 17_dropout
+"""
+
+import torch
+import torch.nn as nn
+
+
+class MyDropout(nn.Module):
+    def __init__(self, p: float = 0.5):
+        super().__init__()
+        pass  # Replace this
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        pass  # Replace this
+
+
+if __name__ == "__main__":
+    d = MyDropout(p=0.5)
+    x = torch.ones(10)
+    d.train()
+    print("Train:", d(x))
+    d.eval()
+    print("Eval: ", d(x))
