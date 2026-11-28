@@ -15,11 +15,14 @@ def cross_entropy_loss(logits: torch.Tensor, targets: torch.Tensor) -> torch.Ten
 
     Returns the mean loss over the batch as a scalar tensor.
     """
-    pass  # Replace this
-
+    shift = logits -  logits.amax(dim=-1, keepdim=True)
+    log_prob = shift - shift.exp().sum(dim=-1, keepdim=True).log().mean()
+    return -log_prob[torch.arange(len(targets)), targets].mean()
 
 if __name__ == "__main__":
     logits = torch.randn(4, 10)
     targets = torch.randint(0, 10, (4,))
+    print(logits)
+    print(targets)
     print("Loss:", cross_entropy_loss(logits, targets))
     print("Ref: ", torch.nn.functional.cross_entropy(logits, targets))
