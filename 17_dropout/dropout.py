@@ -15,10 +15,13 @@ import torch.nn as nn
 class MyDropout(nn.Module):
     def __init__(self, p: float = 0.5):
         super().__init__()
-        pass  # Replace this
+        self.p = p
 
     def forward(self, x: torch.Tensor) -> torch.Tensor:
-        pass  # Replace this
+        if not self.training: 
+            return x
+        
+        return torch.where((torch.rand_like(x) > self.p), x, 0) / (1 - self.p)
 
 
 if __name__ == "__main__":
