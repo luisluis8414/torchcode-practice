@@ -15,11 +15,10 @@ import torch.nn as nn
 class MyEmbedding(nn.Module):
     def __init__(self, num_embeddings: int, embedding_dim: int):
         super().__init__()
-        pass  # Replace this
+        self.weight = nn.Parameter(torch.randn((num_embeddings, embedding_dim)))
 
     def forward(self, indices: torch.Tensor) -> torch.Tensor:
-        pass  # Replace this
-
+        return self.weight[indices]
 
 if __name__ == "__main__":
     emb = MyEmbedding(10, 4)
