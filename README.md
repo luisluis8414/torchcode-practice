@@ -40,10 +40,10 @@ uv run python 01_relu/relu.py
 | # | Task | Difficulty | Solved |
 |---|------|------------|--------|
 | 01 | [ReLU](01_relu/TASK.md) | Easy | yes |
-| 02 | [Softmax](02_softmax/TASK.md) | Easy | no |
-| 16 | [Cross-entropy loss](16_cross_entropy/TASK.md) | Easy | no |
-| 17 | [Dropout](17_dropout/TASK.md) | Easy | no |
-| 18 | [Embedding layer](18_embedding/TASK.md) | Easy | no |
+| 02 | [Softmax](02_softmax/TASK.md) | Easy | yes |
+| 16 | [Cross-entropy loss](16_cross_entropy/TASK.md) | Easy | yes |
+| 17 | [Dropout](17_dropout/TASK.md) | Easy | yes |
+| 18 | [Embedding layer](18_embedding/TASK.md) | Easy | yes |
 | 19 | [GELU activation](19_gelu/TASK.md) | Easy | no |
 | 20 | [Kaiming initialization](20_weight_init/TASK.md) | Easy | no |
 | 21 | [Gradient norm clipping](21_gradient_clipping/TASK.md) | Easy | no |
